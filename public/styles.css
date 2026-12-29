@@ -748,3 +748,169 @@ h1 em {
   .models-heading { padding-top: 58px; }
   .model-button { width: 100%; }
 }
+
+/* Charity page */
+.charity-hero-split {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: clamp(32px, 6vw, 80px);
+  align-items: center;
+  padding: clamp(56px, 7vw, 96px) 0;
+}
+
+.charity-hero-split h1 { font-size: clamp(3.4rem, 6.6vw, 6.2rem); }
+
+.charity-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) + 6px);
+  box-shadow: 0 0 90px rgba(240,106,56,.14);
+}
+
+.charity-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.status-list { margin: 0; }
+
+.status-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 13px 0;
+  border-top: 1px solid var(--line);
+}
+
+.status-list dt { color: var(--muted); }
+.status-list dd { margin: 0; font-weight: 700; text-align: right; }
+.charity-pair .cause-note { color: var(--muted); font-size: .88rem; }
+
+.charity-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.charity-steps li {
+  padding: 30px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.step-number {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--ink);
+  background: linear-gradient(135deg, var(--ember-bright), var(--gold));
+  font-weight: 700;
+}
+
+.charity-steps h3 {
+  margin: 24px 0 12px;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.charity-steps p,
+.charity-questions details p,
+.charity-closing p:not(.eyebrow) {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.charity-questions {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: clamp(28px, 6vw, 80px);
+}
+
+.charity-questions h2,
+.charity-closing h2 {
+  margin: 0;
+  font-size: clamp(2.6rem, 4.6vw, 4.2rem);
+  line-height: 1;
+  letter-spacing: -.045em;
+  font-weight: 500;
+}
+
+.charity-questions details { border-top: 1px solid var(--line); }
+.charity-questions details:last-child { border-bottom: 1px solid var(--line); }
+
+.charity-questions summary {
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  cursor: pointer;
+  font-weight: 700;
+  line-height: 1.4;
+  list-style: none;
+}
+
+.charity-questions summary::-webkit-details-marker { display: none; }
+
+.charity-questions summary::after {
+  content: "+";
+  color: var(--gold);
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.charity-questions details[open] summary::after { content: "–"; }
+.charity-questions details p { padding: 0 40px 22px 0; }
+
+.charity-closing {
+  margin-top: 40px;
+  margin-bottom: clamp(72px, 10vw, 120px);
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) + 8px);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.charity-closing img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 560px;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+
+.charity-closing > div { padding: clamp(28px, 5vw, 64px); }
+.charity-closing p:not(.eyebrow) { margin-top: 24px; }
+
+@media (max-width: 900px) {
+  .charity-hero-split,
+  .charity-pair,
+  .charity-steps,
+  .charity-questions,
+  .charity-closing { grid-template-columns: 1fr; }
+
+  .charity-art { max-width: 560px; }
+  .charity-closing img { height: auto; aspect-ratio: 1; max-height: 460px; }
+}
+
+@media (max-width: 680px) {
+  .charity-hero-split { padding: 48px 0 40px; }
+  .charity-hero-split h1 { font-size: clamp(3rem, 15vw, 4.4rem); }
+  .charity-steps li { padding: 24px; }
+}
