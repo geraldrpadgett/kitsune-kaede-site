@@ -213,11 +213,20 @@ h1 em {
   padding: clamp(56px, 8vw, 92px) 0;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: clamp(32px, 8vw, 100px);
-  align-items: end;
+  gap: clamp(32px, 6vw, 80px);
+  align-items: center;
 }
 
-.cause-teaser h2,
+.cause-teaser-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) + 6px);
+}
+
+.cause-teaser-copy { margin-top: 28px; }
+
 .section-heading h2,
 .transparency-panel h2,
 .charity-cta h2 {
@@ -234,6 +243,14 @@ h1 em {
 .charity-cta > p {
   color: var(--muted);
   line-height: 1.75;
+}
+
+.cause-teaser h2 {
+  margin: 0;
+  font-size: clamp(2.6rem, 4.6vw, 4.2rem);
+  line-height: 1;
+  letter-spacing: -.045em;
+  font-weight: 500;
 }
 
 .cause-teaser-copy p {
