@@ -619,73 +619,6 @@ h1 em {
 
 .lore-panel p + p { margin-top: 24px; }
 
-.lore-forms {
-  margin-top: 18px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 18px;
-}
-
-.form-card {
-  min-height: 310px;
-  padding: 30px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--panel);
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 26px;
-  align-items: start;
-}
-
-.form-card-traditional {
-  background:
-    radial-gradient(circle at 0% 100%, rgba(169,55,43,.13), transparent 22rem),
-    var(--panel);
-}
-
-.form-card-modern {
-  background:
-    radial-gradient(circle at 100% 100%, rgba(213,162,92,.09), transparent 22rem),
-    var(--panel);
-}
-
-.form-number {
-  width: 44px;
-  height: 44px;
-  display: grid;
-  place-items: center;
-  border: 1px solid rgba(213,162,92,.25);
-  border-radius: 50%;
-  color: var(--gold);
-  font-size: .72rem;
-  letter-spacing: .08em;
-}
-
-.form-kicker {
-  margin: 5px 0 11px;
-  color: var(--gold);
-  text-transform: uppercase;
-  letter-spacing: .14em;
-  font-size: .68rem;
-  font-weight: 700;
-}
-
-.form-card h3,
-.model-content h3 {
-  margin: 0;
-  font-family: "Fraunces", Georgia, serif;
-  font-size: clamp(1.8rem, 3vw, 2.6rem);
-  font-weight: 500;
-  line-height: 1.05;
-}
-
-.form-card p:last-child {
-  margin: 18px 0 0;
-  color: var(--muted);
-  line-height: 1.72;
-}
-
 /* Models */
 .models-section {
   padding: 20px 0 clamp(90px, 12vw, 150px);
@@ -763,6 +696,14 @@ h1 em {
   font-weight: 700;
 }
 
+.model-content h3 {
+  margin: 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 500;
+  line-height: 1.05;
+}
+
 .model-content > p {
   margin: 18px 0 0;
   color: var(--muted);
@@ -772,7 +713,6 @@ h1 em {
 .model-button { margin-top: 26px; }
 
 @media (max-width: 900px) {
-  .lore-forms,
   .models-heading,
   .model-grid {
     grid-template-columns: 1fr;
@@ -785,14 +725,7 @@ h1 em {
   .lore-section { padding: 72px 0; }
 
   .lore-panel,
-  .form-card,
   .model-content { padding: 24px; }
-
-  .form-card {
-    grid-template-columns: 1fr;
-    min-height: auto;
-    gap: 18px;
-  }
 
   .models-section { padding-bottom: 90px; }
   .models-heading { padding-top: 58px; }
