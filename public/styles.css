@@ -722,10 +722,10 @@ h1 em {
 }
 
 .model-visual {
-  min-height: 300px;
+  height: 360px;
   position: relative;
   display: grid;
-  place-items: center;
+  place-items: end center;
   overflow: hidden;
   background:
     radial-gradient(circle at 50% 48%, rgba(240,106,56,.22), transparent 35%),
@@ -742,7 +742,8 @@ h1 em {
 
 .model-orbit {
   position: absolute;
-  width: 210px;
+  top: 50px;
+  width: 270px;
   aspect-ratio: 1;
   border: 1px solid rgba(213,162,92,.28);
   border-radius: 50%;
@@ -764,51 +765,25 @@ h1 em {
 .model-orbit::before { width: 1px; height: 140%; }
 .model-orbit::after { width: 140%; height: 1px; }
 
-
-
-.model-icon {
+.model-photo {
   position: relative;
-  z-index: 2;
-  width: 110px;
-  height: 110px;
-  display: grid;
-  place-items: center;
-}
-
-.model-icon svg {
-  width: 100%;
-  height: 100%;
+  z-index: 1;
   display: block;
-}
-
-.model-icon-fire svg {
-  fill: var(--ember-bright);
-  filter: drop-shadow(0 0 24px rgba(240, 106, 56, .28));
-}
-
-.model-icon-fire svg path:last-child {
-  fill: #ffd2ae;
-}
-
-.model-icon-controller svg {
-  fill: var(--gold);
-  stroke: var(--gold);
-  stroke-width: 2.5;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  filter: drop-shadow(0 0 24px rgba(213, 162, 92, .22));
-}
-
-.model-icon-controller svg circle,
-.model-icon-controller svg path:nth-child(2) {
-  fill: none;
+  width: 360px;
+  height: 360px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
 }
 
 .model-visual-label {
   position: absolute;
-  bottom: 22px;
-  left: 24px;
-  color: #8e8077;
+  z-index: 2;
+  bottom: 16px;
+  left: 16px;
+  padding: 7px 11px;
+  border-radius: 999px;
+  color: var(--cream);
+  background: rgba(12, 10, 13, .82);
   font-size: .68rem;
   text-transform: uppercase;
   letter-spacing: .16em;
@@ -861,6 +836,7 @@ h1 em {
 
   .models-section { padding-bottom: 90px; }
   .models-heading { padding-top: 58px; }
-  .model-visual { min-height: 250px; }
+  .model-visual { height: 320px; }
+  .model-photo { width: 320px; height: 320px; }
   .model-button { width: 100%; }
 }
